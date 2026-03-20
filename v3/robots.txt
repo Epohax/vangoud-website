@@ -1,0 +1,11 @@
+# robots.txt for Van Goud vzw
+
+User-agent: *
+Allow: /
+
+# Disallow admin areas if they exist
+# Disallow: /admin/
+# Disallow: /private/
+
+# Sitemap location (create sitemap.xml if needed)
+Sitemap: https://www.vangoud.be/sitemap.xml

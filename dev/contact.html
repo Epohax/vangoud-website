@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+	    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7FZMXVNVJD"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-7FZMXVNVJD');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Van Goud vzw</title>
+    <meta name="description" content="Neem contact op met Van Goud vzw. We staan open voor vragen, samenwerkingen en nieuwe connecties.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-text">Van Goud</span>
+                <span class="logo-symbol">Au</span>
+            </a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="over.html" class="nav-link">Over ons</a></li>
+                <li><a href="wat.html" class="nav-link">Wat we doen</a></li>
+                <li><a href="autisme.html" class="nav-link">Autisme begrijpen</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li><a href="steun.html" class="nav-link">Steun ons</a></li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Contact</h1>
+                <p class="page-intro">We staan open voor vragen, samenwerkingen en nieuwe connecties</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2 class="section-title">Neem contact op</h2>
+                        <p class="contact-intro">Heb je vragen over onze organisatie, wil je deelnemen aan een training, of ben je geïnteresseerd in een samenwerking? We horen graag van je.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail">
+                                <div class="contact-icon">📍</div>
+                                <div class="contact-text">
+                                    <h3>Adres</h3>
+                                    <p>Andrelaan 4<br>2960 Brecht<br>België</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail">
+                                <div class="contact-icon">📧</div>
+                                <div class="contact-text">
+                                    <h3>Email</h3>
+                                    <p><a href="#" id="email-link" class="email-link"><span id="email-address"></span></a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail">
+                                <div class="contact-icon">🏢</div>
+                                <div class="contact-text">
+                                    <h3>Organisatie informatie</h3>
+                                    <p>Van Goud vzw<br>BTW: BE1023.342.476</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-note">
+                            <h3>Nog in opbouw</h3>
+                            <p>We zijn momenteel nog volop bezig met het opzetten van onze organisatie. Contactinformatie zoals telefoonnummers zullen binnenkort beschikbaar zijn.</p>
+                            <p>In de tussentijd kun je ons bereiken via het contactformulier of via email.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <!-- 
+                            IMPORTANT: Replace YOUR_FORMSPREE_ID with your actual Formspree form ID
+                            Get this from your Formspree dashboard: https://formspree.io/forms
+                            It will look like: https://formspree.io/f/xyzabc123
+                        -->
+                        <form class="contact-form" action="https://formspree.io/f/mykdwzrp" method="POST">
+                            <div class="form-group">
+                                <label for="name">Naam *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">E-mailadres *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Telefoonnummer</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Onderwerp *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Kies een onderwerp</option>
+                                    <option value="Algemene vraag">Algemene vraag</option>
+                                    <option value="Interesse in trainingen">Interesse in trainingen</option>
+                                    <option value="Vraag over begeleiding">Vraag over begeleiding</option>
+                                    <option value="Samenwerkingsmogelijkheden">Samenwerkingsmogelijkheden</option>
+                                    <option value="Vrijwilligerswerk">Vrijwilligerswerk</option>
+                                    <option value="Donaties of sponsoring">Donaties of sponsoring</option>
+                                    <option value="Anders">Anders</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Bericht *</label>
+                                <textarea id="message" name="message" rows="6" required></textarea>
+                            </div>
+
+                            <!-- Formspree's spam protection -->
+                            <input type="hidden" name="_subject" value="Nieuw contactformulier Van Goud vzw">
+                            <input type="text" name="_gotcha" style="display:none">
+                            
+                            <!-- Formspree redirect after submission (optional) -->
+                            <!-- <input type="hidden" name="_next" value="https://www.vangoud.be/bedankt.html"> -->
+
+                            <button type="submit" class="btn btn-primary">Verstuur bericht</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reasons-to-contact">
+            <div class="container">
+                <h2 class="section-title center">Waarom contact opnemen?</h2>
+                <div class="reasons-grid">
+                    <div class="reason-card">
+                        <h3>Je zoekt ondersteuning</h3>
+                        <p>Voor jezelf of een dierbare met autisme</p>
+                    </div>
+                    <div class="reason-card">
+                        <h3>Je wilt meer leren</h3>
+                        <p>Over autisme, neurodivergentie of onze trainingen</p>
+                    </div>
+                    <div class="reason-card">
+                        <h3>Je wilt samenwerken</h3>
+                        <p>Als organisatie, bedrijf of instelling</p>
+                    </div>
+                    <div class="reason-card">
+                        <h3>Je wilt vrijwilligerswerk doen</h3>
+                        <p>En bijdragen aan onze missie</p>
+                    </div>
+                    <div class="reason-card">
+                        <h3>Je wilt doneren</h3>
+                        <p>En ons werk financieel ondersteunen</p>
+                    </div>
+                    <div class="reason-card">
+                        <h3>Je hebt een andere vraag</h3>
+                        <p>We beantwoorden graag al je vragen</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Van Goud vzw</h3>
+                    <p>Een vzw die mensen met autisme en hun omgeving ondersteunt.</p>
+                    <p class="footer-meta">BTW: BE1023.342.476</p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact</h3>
+                    <p>Andrelaan 4<br>2960 Brecht<br>België</p>
+                    <p class="footer-email">
+                        <a href="#" id="footer-email-link" aria-label="Email ons">Email: <span id="footer-email-address"></span></a>
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Navigatie</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="over.html">Over ons</a></li>
+                        <li><a href="wat.html">Wat we doen</a></li>
+                        <li><a href="autisme.html">Autisme begrijpen</a></li>
+                        <li><a href="steun.html">Steun ons</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+<div class="footer-bottom">
+    <p>&copy; 2025 Van Goud vzw. Alle rechten voorbehouden. | <a href="privacy.html">Privacybeleid</a></p>
+</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+    // Spam-protected email address
+    (function() {
+        const user = 'info';
+        const domain = 'vangoud.be';
+        const email = user + '@' + domain;
+        
+        // Header email
+        const emailLink = document.getElementById('email-link');
+        const emailSpan = document.getElementById('email-address');
+        if (emailLink && emailSpan) {
+            emailLink.href = 'mailto:' + email;
+            emailSpan.textContent = email;
+        }
+        
+        // Footer email
+        const footerEmailLink = document.getElementById('footer-email-link');
+        const footerEmailSpan = document.getElementById('footer-email-address');
+        if (footerEmailLink && footerEmailSpan) {
+            footerEmailLink.href = 'mailto:' + email;
+            footerEmailSpan.textContent = email;
+        }
+    })();
+    </script>
+</body>
+</html>

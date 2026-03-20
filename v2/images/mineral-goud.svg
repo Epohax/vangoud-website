@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <radialGradient id="goldGrad" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#F0C84A"/>
+      <stop offset="60%" stop-color="#C9A130"/>
+      <stop offset="100%" stop-color="#9A6F00"/>
+    </radialGradient>
+    <radialGradient id="goldShine" cx="30%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#FBF3DC" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#C9A130" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Main nugget body - irregular organic shape -->
+  <path d="M22 52 C14 45 12 34 18 24 C23 15 35 10 46 13 C56 16 65 24 64 36 C63 46 56 56 46 60 C36 64 28 58 22 52Z" fill="url(#goldGrad)"/>
+  <!-- Facet 1 - top right lighter -->
+  <path d="M46 13 C56 16 65 24 64 36 C60 28 54 20 46 13Z" fill="#F0C84A" opacity="0.5"/>
+  <!-- Facet 2 - bottom darker -->
+  <path d="M22 52 C28 58 36 64 46 60 C38 62 30 58 22 52Z" fill="#9A6F00" opacity="0.4"/>
+  <!-- Shine overlay -->
+  <path d="M22 52 C14 45 12 34 18 24 C23 15 35 10 46 13 C56 16 65 24 64 36 C63 46 56 56 46 60 C36 64 28 58 22 52Z" fill="url(#goldShine)"/>
+  <!-- Edge highlight top-left -->
+  <path d="M18 24 C23 15 35 10 46 13" fill="none" stroke="#FBF3DC" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+</svg>

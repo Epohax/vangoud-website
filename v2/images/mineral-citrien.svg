@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <linearGradient id="citrGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FFFAF5" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#F0A840"/>
+      <stop offset="100%" stop-color="#A03800"/>
+    </linearGradient>
+    <linearGradient id="citrFacet" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FFE8C0"/>
+      <stop offset="100%" stop-color="#C86018"/>
+    </linearGradient>
+    <linearGradient id="citrGlow" x1="0.5" y1="1" x2="0.5" y2="0">
+      <stop offset="0%" stop-color="#FFFAF5" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#F0C860" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Main crystal body - hexagonal prism -->
+  <polygon points="40,8 48,18 48,62 32,62 32,18" fill="url(#citrGrad)"/>
+  <!-- Right facet - darker -->
+  <polygon points="48,18 54,24 54,66 48,62" fill="url(#citrFacet)"/>
+  <!-- Left lighter facet -->
+  <polygon points="32,18 28,24 28,66 32,62" fill="#FFFAF5" opacity="0.35"/>
+  <!-- Top tip faces -->
+  <polygon points="40,8 48,18 32,18" fill="#F0C84A" opacity="0.7"/>
+  <!-- Inner light ray - translucency effect -->
+  <line x1="40" y1="8" x2="40" y2="62" stroke="url(#citrGlow)" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <!-- Edge highlight -->
+  <line x1="40" y1="8" x2="34" y2="18" stroke="#FFFAF5" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+</svg>

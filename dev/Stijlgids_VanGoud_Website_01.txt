@@ -1,0 +1,931 @@
+═══════════════════════════════════════════════════════════════════════════════
+VAN GOUD VZW — VOLLEDIGE STIJLGIDS VOOR WEBSITE REDESIGN
+═══════════════════════════════════════════════════════════════════════════════
+
+Dit document bevat alle informatie die een AI (of ontwikkelaar) nodig heeft om de 
+website vangoud.be te herbouwen volgens de nieuwe huisstijl. Kopieer de volledige 
+tekst en geef deze door aan Claude of een andere AI die de site opbouwt.
+
+═══════════════════════════════════════════════════════════════════════════════
+1. MISSIE & DOELGROEP
+═══════════════════════════════════════════════════════════════════════════════
+
+Van Goud vzw ondersteunt mensen met autisme en andere vormen van neurodivergentie 
+(ADHD, dyslexie, dyscalculie, dyspraxie, HSP) in de regio Brecht, Antwerpen. De 
+organisatie biedt werkgelegenheid, begeleiding, educatie en bewustwording.
+
+De tagline: "Omdat mensen van goud zijn"
+
+De website moet:
+- Toegankelijk zijn voor neurodivergente bezoekers (dyslexie, ADHD, etc.)
+- Warm, professioneel én serieus aanvoelen
+- Wetenschap en menselijkheid combineren via het mineralen-thema
+- Duidelijk communiceren welke profielen worden ondersteund
+
+
+═══════════════════════════════════════════════════════════════════════════════
+2. KLEURENPALET — GOUD & LAPIS LAZULI
+═══════════════════════════════════════════════════════════════════════════════
+
+Het kleurenpalet is gebaseerd op het kleurenwiel: goud en indigoblauw (lapis lazuli) 
+zijn echte complementaire kleuren — 180° tegenover elkaar. Dit schept maximaal 
+visueel contrast voor titels en sleutelpunten.
+
+——— PRIMAIR: GOUD ———
+#9A6F00  — Goud Diep     (tekst op lichte achtergronden, donkere accenten)
+#C9A130  — Goud          (hoofdkleur, borders, iconen)
+#F0C84A  — Goud Helder   (titels op donkere achtergronden, highlights)
+#FBF3DC  — Goud Pale     (achtergrond voor infoboxen, highlight-secties)
+
+——— COMPLEMENTAIR: LAPIS LAZULI BLAUW ———
+#1A2A6C  — Lapis Diep    (hero backgrounds, navigatie, footer)
+#2B4BBF  — Lapis         (H2–H3 koppen, links, belangrijke UI-elementen)
+#4A6FD4  — Lapis Mid     (hover states, secundaire accentkleur)
+#E8EDFB  — Lapis Pale    (sectie achtergronden, infoboxen)
+
+——— NEUTRAAL: TEKST & ACHTERGROND ———
+#181620  — Ink           (body tekst — hoofdkleur voor alle lopende tekst)
+#3A3750  — Ink Soft      (secundaire tekst, captions)
+#6E6C80  — Ink Muted     (labels, metadata, minder belangrijke info)
+#F8F6F2  — Perkament     (pagina-achtergrond — GEEN zuiver wit)
+#EDE9E0  — Perkament Donker (borders, dividers, kaart-randen)
+#FFFFFF  — Wit           (kaarten, content-blokken)
+
+——— MINERAAL-KLEUREN (secundair, voor profielpagina's) ———
+#7B52AB  — Amethyst      (ADHD — gebruikt voor profielkaarten en iconen)
+#F0EAF9  — Amethyst Pale
+
+#C45C10  — Citrien       (Dyslexie — rood-oranje tint, NIET bruin)
+#FEF0E4  — Citrien Pale
+
+#0E7C8B  — Aquamarijn    (Dyscalculie — blauw-groen)
+#E0F4F6  — Aquamarijn Pale
+
+#1A7A3C  — Malachiet     (Dyspraxie & HSP — diep groen)
+#E2F5EB  — Malachiet Pale
+
+
+═══════════════════════════════════════════════════════════════════════════════
+3. TYPOGRAFIE — LEXEND & ATKINSON HYPERLEGIBLE
+═══════════════════════════════════════════════════════════════════════════════
+
+Beide fonts zijn gratis beschikbaar via Google Fonts en wetenschappelijk getest 
+voor neurodivergentie-vriendelijke leesbaarheid.
+
+——— LEXEND (voor koppen, knoppen, navigatie) ———
+Google Fonts: https://fonts.google.com/specimen/Lexend
+Weights: 400 (regular), 500 (medium), 600 (semi-bold), 700 (bold)
+
+Gebruik:
+- H1: 700, 40–48px
+- H2: 700, 24–26px
+- H3: 600, 18–20px
+- Knoppen: 600, 14–15px
+- Navigatie: 400, 12–13px
+
+Wetenschappelijke achtergrond:
+Lexend is ontwikkeld door Thomas Jockin en Google om leessnelheid te verhogen door 
+"visuele stress" te verminderen. Onderzoek bij 1.000 lezers toonde verbeterde 
+leesprestaties aan, vooral bij ADHD en dyslexie.
+
+——— ATKINSON HYPERLEGIBLE (voor body tekst) ———
+Google Fonts: https://fonts.google.com/specimen/Atkinson+Hyperlegible
+Weights: 400 (regular), 700 (bold)
+
+Gebruik:
+- Body tekst: 400, 18px, line-height 1.75, letter-spacing 0.02em
+- Kleine tekst / captions: 400, 14px, line-height 1.6
+- Belangrijke nadruk: 700 (gebruik dit ipv italic)
+
+Wetenschappelijke achtergrond:
+Ontworpen door het Braille Institute in samenwerking met lage-visie specialisten. 
+Elk karakter is maximaal onderscheidbaar: b/d/p/q zijn onmogelijk te verwarren. 
+Gewonnen: Fast Company Innovation by Design Award.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+4. TOEGANKELIJKHEIDSREGELS (VERPLICHT)
+═══════════════════════════════════════════════════════════════════════════════
+
+Deze regels zijn niet-onderhandelbaar voor een vzw die neurodivergente mensen 
+ondersteunt:
+
+1. MINIMALE TEKSTGROOTTE
+   - Body tekst: NOOIT kleiner dan 18px op desktop, 16px op mobiel
+   - Kleine tekst (captions, labels): minimaal 14px
+
+2. REGELAFSTAND (LINE-HEIGHT)
+   - Body tekst: minimaal 1.75×
+   - Koppen: minimaal 1.2×
+   - Reden: voorkomt "riviereffect" bij dyslexie waar regels in elkaar overlopen
+
+3. LETTERAFSTAND (LETTER-SPACING)
+   - Body tekst: 0.02em
+   - Koppen: normaal (0)
+   - Labels/knoppen: 0.05–0.1em
+
+4. MAXIMALE REGELBREEDTE
+   - Lopende tekst: NOOIT breder dan 640px (≈ 70 tekens)
+   - Reden: bredere regels maken het moeilijk de volgende regel terug te vinden 
+     voor ADHD-lezers
+
+5. TEKSTUITLIJNING
+   - Altijd links uitlijnen, NOOIT justified
+   - Justified text creëert ongelijke woordspaties die bij dyslexie sterk 
+     verwarrend zijn
+
+6. GEEN CURSIEF VOOR BODY
+   - Cursief (italic) vertraagt leessnelheid bij dyslexie significant
+   - Gebruik bold (700 weight) voor nadruk, niet italic
+
+7. NIET-WITTE ACHTERGROND
+   - Pagina-achtergrond: #F8F6F2 (perkament), NIET zuiver wit (#FFFFFF)
+   - Reden: zuiver wit kan bij Irlen Syndroom en lichtgevoeligheid pijnlijk zijn
+
+8. WCAG CONTRAST
+   - Body tekst op achtergrond: minimaal 4.5:1 (WCAG AA), streef 7:1 (AAA)
+   - Grote tekst (18px+, bold): minimaal 3:1
+   - Huidige combinaties die voldoen:
+     * #181620 (Ink) op #F8F6F2 (Perkament): 14.2:1 ✓ AAA
+     * #F0C84A (Goud Helder) op #1A2A6C (Lapis Diep): 8.4:1 ✓ AAA
+     * #2B4BBF (Lapis) op #FFFFFF (Wit): 10.1:1 ✓ AAA
+
+9. FOCUS-STATES
+   - Alle interactieve elementen (links, knoppen) moeten een duidelijke 
+     focus-state hebben voor toetsenbordnavigatie
+   - Implementatie: outline: 2px solid #2B4BBF; outline-offset: 2px;
+
+10. SKIP-NAVIGATIE
+    - Voeg een "Spring naar inhoud" link toe als eerste element (verborgen 
+      totdat toetsenbordfocus erop komt)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+5. MINERAAL-ILLUSTRATIES — AI GENERATIE INSTRUCTIES
+═══════════════════════════════════════════════════════════════════════════════
+
+De website gebruikt mineraal-illustraties per neurodivergent profiel. Deze moeten 
+gegenereerd worden via een AI image generator.
+
+——— AANBEVOLEN GRATIS AI TOOLS ———
+
+1. **Recraft** (https://www.recraft.ai/ai-vector-generator)
+   - Beste keuze: genereert direct in vector-formaat (SVG)
+   - Gratis plan: 4 generaties per dag
+   - Voordeel: schaalbaar zonder kwaliteitsverlies
+
+2. **Craiyon** (https://www.craiyon.com/)
+   - Volledig gratis, onbeperkt
+   - Kies "Vector" stijl in de interface
+   - Nadeel: watermark op gratis versie (kan weggewerkt worden in editor)
+
+3. **OpenArt** (https://openart.ai/)
+   - Gratis plan: 50 credits/maand
+   - Goede kwaliteit voor geometric art
+
+——— ALGEMENE DESIGN-INSTRUCTIES VOOR ALLE MINERALEN ———
+
+**Visuele stijl (BELANGRIJK — lees dit eerst):**
+- Flat vector illustration style
+- 3 tot 5 grote vlakken per kristal — GEEN cluttered details
+- Elk vlak heeft ÉÉN gradient van licht naar schaduw
+- GEEN kleine interne lijntjes of structuren
+- GEEN witte cirkels als highlights
+- Highlights zijn: een subtiele tweede lijn parallel aan de omlijning die diffuus 
+  vervaagt, enkel aan de bovenkant waar licht vandaan komt
+- Lichtbron: linksboven, consistent
+- Achtergrond: zuiver wit of transparant
+- Schaal: ontwerp voor 72px als primaire grootte, moet ook werken op 36px en 160px
+
+**Kleurgebruik:**
+- Gebruik de exacte hex-codes uit het palet hierboven
+- Gradients: van licht (pale tint) naar verzadigd (deep tint) binnen dezelfde 
+  kleurfamilie
+- NOOIT grijstinten toevoegen in gradients — alleen variatie in saturatie en 
+  helderheid binnen de kleur
+- Schaduwvlakken: diepere verzadigde tint, geen grijs of zwart
+
+**Schaalbaarheidsvereiste (KRITISCH — lees zorgvuldig):**
+
+De mineraal-illustraties worden op drie verschillende groottes gebruikt doorheen de 
+website. Het design moet op ALLE drie de schalen even herkenbaar en visueel sterk 
+zijn. Dit betekent:
+
+1. KLEIN (icoon naast tekst): 40×40px
+   - Gebruikt in: menu-items, inline labels, kleine badges
+   - Vereiste: het mineraal moet onmiddellijk herkenbaar zijn als "goud nugget", 
+     "paarse punten", "groene bollen" etc.
+   - Design moet: maximaal 3 grote vormen, GEEN kleine details
+   - Test: als je op 40px niet meer ziet wat het is, versimpel radicaal
+
+2. MIDDEL (kaart-icoon): 80×80px
+   - Gebruikt in: profielkaarten op homepage, sectiekoppen, featured content
+   - Vereiste: volledige vorm zichtbaar, subtiele details mogen nu wel
+   - Design moet: balans tussen herkenning en esthetische details
+   - Dit is de PRIMAIRE ontwerpgrootte — ontwerp eerst voor 80px
+
+3. GROOT (hero/feature): 160×160px
+   - Gebruikt in: hero-secties, full-width features, about-pagina headers
+   - Vereiste: alle visuele rijkdom zichtbaar, gradiënten volledig zichtbaar
+   - Design moet: schaalbaar zijn vanuit de 80px-versie zonder kwaliteitsverlies
+
+**Ontwerpstrategie:**
+- Begin met de 80px-versie (middel) als basis-ontwerp
+- Test door te schalen naar 40px — als details verdwijnen, versimpel
+- Test door te schalen naar 160px — gradients en highlights moeten versterken, 
+  niet vervagen
+
+**Waarom dit belangrijk is:**
+Als een mineraal 15 kleine facetlijnen heeft op 160px, zijn dat op 40px gewoon 
+pixels-ruis. De vorm verliest zijn herkenning. Het design moet dus "schaal-
+agnostisch" zijn — grote simpele vormen die op elke grootte functioneren.
+
+**AI Generator instructie toevoegen aan elke prompt:**
+"Design must remain recognizable at 40px icon size — use 3-5 large geometric 
+shapes maximum, no small internal details, test at multiple scales."
+
+**Technische export:**
+- Bestandsformaat: SVG (vector) bij voorkeur — schaalt perfect zonder kwaliteitsverlies
+- Alternatief PNG: exporteer op 512×512px met transparante achtergrond
+- Voor PNG: maak 3 versies (@1x 80px, @2x 160px, @3x 240px voor Retina displays)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+6A. ICONOGRAFIE — EXACTE GROOTTES & IMPLEMENTATIE
+═══════════════════════════════════════════════════════════════════════════════
+
+Deze sectie definieert de exacte pixel-groottes, margins en implementatieregels 
+voor mineraal-iconen doorheen de website.
+
+——— DRIE STANDAARD GROOTTES ———
+
+**KLEIN — 40×40px**
+Gebruik: inline iconen, navigatie-badges, labels naast tekst
+Container: 40×40px
+Icoon zelf: 36×36px (4px margin rondom)
+Margin rondom in layout: 8px verticaal, 12px horizontaal
+Shadow: none (te klein voor schaduw)
+
+Voorbeeld context:
+┌────────────────────────────────┐
+│ [icoon 40px]  Autisme          │  ← menu-item
+│        12px→   ←8px boven/onder│
+└────────────────────────────────┘
+
+CSS implementatie:
+.mineral-icon-sm {
+  width: 40px;
+  height: 40px;
+  padding: 2px;
+  margin: 8px 12px;
+}
+
+**MIDDEL — 80×80px** (primaire grootte)
+Gebruik: kaarten, sectie-headers, featured content
+Container: 80×80px
+Icoon zelf: 72×72px (8px margin rondom)
+Margin rondom in layout: 16px verticaal, 20px horizontaal
+Shadow: 0 4px 12px rgba(0,0,0,0.08)
+
+Voorbeeld context:
+┌─────────────────────────────────────┐
+│          [icoon 80px]               │
+│          16px boven                 │
+│                                     │
+│     Autisme — Goud                  │  ← kaart op homepage
+│     Beschrijving tekst...           │
+│          16px onder                 │
+└─────────────────────────────────────┘
+
+CSS implementatie:
+.mineral-icon-md {
+  width: 80px;
+  height: 80px;
+  padding: 4px;
+  margin: 16px 20px;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.08));
+  transition: transform 0.3s ease;
+}
+.mineral-icon-md:hover {
+  transform: translateY(-3px) rotate(2deg);
+}
+
+**GROOT — 160×160px**
+Gebruik: hero-secties, pagina-headers, feature-illustraties
+Container: 160×160px
+Icoon zelf: 144×144px (16px margin rondom)
+Margin rondom in layout: 32px verticaal, 40px horizontaal
+Shadow: 0 8px 24px rgba(0,0,0,0.12)
+
+Voorbeeld context:
+┌──────────────────────────────────────────┐
+│                                          │
+│         [icoon 160px]                    │
+│              32px                        │
+│                                          │
+│    Over Autisme                          │  ← hero op detail-pagina
+│    Grote beschrijving...                 │
+└──────────────────────────────────────────┘
+
+CSS implementatie:
+.mineral-icon-lg {
+  width: 160px;
+  height: 160px;
+  padding: 8px;
+  margin: 32px 40px;
+  filter: drop-shadow(0 8px 24px rgba(0,0,0,0.12));
+  transition: transform 0.4s ease;
+}
+.mineral-icon-lg:hover {
+  transform: translateY(-6px) rotate(3deg);
+}
+
+——— IMPLEMENTATIEREGELS ———
+
+**1. Altijd in een container plaatsen**
+Plaats mineraal-iconen nooit los op de pagina. Gebruik altijd een container die 
+de juiste padding en margin handhaaft:
+
+<div class="icon-container icon-container-md">
+  <img src="gold-nugget.svg" alt="Goud — Autisme" class="mineral-icon-md">
+</div>
+
+**2. Alt-teksten zijn verplicht**
+Elke mineraal-icoon moet een beschrijvende alt-tekst hebben:
+- Goed: alt="Goud nugget — symboliseert autisme"
+- Fout: alt="icoon" of alt="goud"
+
+**3. Achtergrond-compatibiliteit**
+Mineraal-iconen werken op de volgende achtergronden:
+- #FFFFFF (wit) — primair
+- #F8F6F2 (perkament) — primair
+- Pale-varianten van mineraalkleuren (#FBF3DC, #F0EAF9, etc.)
+- NIET op donkere achtergronden (#1A2A6C, #2B4BBF) — te weinig contrast
+
+Als een icoon op donkere achtergrond moet staan, plaats het in een witte of 
+pale-kleurige "badge" container van minimaal 60×60px (voor 40px icoon) of 
+100×100px (voor 80px icoon).
+
+**4. Spacing tussen icoon en tekst**
+- Klein icoon + tekst: 12px horizontale ruimte
+- Middel icoon boven tekst: 16px verticale ruimte
+- Groot icoon boven tekst: 24px verticale ruimte
+
+**5. Hover-states (optioneel maar aanbevolen)**
+Bij alle iconen groter dan 40px:
+- translateY(-3px tot -6px) — lichte lift
+- rotate(2deg tot 4deg) — subtiele kanteling
+- Transition duration: 0.3–0.4s ease
+- GEEN scale() transformatie — behoudt visuele stabiliteit
+
+——— GRID LAYOUTS MET ICONEN ———
+
+**Homepage profielkaarten (5 kaarten naast elkaar):**
+Desktop (>920px):
+- 5 kolommen
+- Elke kaart: 160px breed minimum
+- Gap tussen kaarten: 20px
+- Icoon per kaart: 80×80px (middel)
+
+Tablet (640–920px):
+- 3 kolommen, dan 2 op nieuwe rij
+- Gap: 16px
+- Icoon: 80×80px
+
+Mobiel (<640px):
+- Horizontaal scrollbare rij (overflow-x: auto, snap-scroll)
+- Elke kaart: 240px breed
+- Gap: 12px
+- Icoon: 80×80px
+
+CSS voorbeeld:
+.profile-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+@media (max-width: 640px) {
+  .profile-cards {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 12px;
+  }
+  .profile-card {
+    min-width: 240px;
+    scroll-snap-align: start;
+  }
+}
+
+——— RETINA / HOGE-RES DISPLAYS ———
+
+Als je PNG gebruikt in plaats van SVG, lever 3 versies aan per icoon:
+
+Klein (40px display):
+- gold-nugget-sm.png: 40×40px (@1x)
+- gold-nugget-sm@2x.png: 80×80px (@2x voor Retina)
+- gold-nugget-sm@3x.png: 120×120px (@3x voor high-DPI)
+
+Middel (80px display):
+- gold-nugget-md.png: 80×80px (@1x)
+- gold-nugget-md@2x.png: 160×160px (@2x)
+- gold-nugget-md@3x.png: 240×240px (@3x)
+
+Groot (160px display):
+- gold-nugget-lg.png: 160×160px (@1x)
+- gold-nugget-lg@2x.png: 320×320px (@2x)
+- gold-nugget-lg@3x.png: 480×480px (@3x)
+
+HTML implementatie:
+<img src="gold-nugget-md.png" 
+     srcset="gold-nugget-md@2x.png 2x, gold-nugget-md@3x.png 3x"
+     alt="Goud nugget — Autisme"
+     class="mineral-icon-md">
+
+**SVG is sterk aangeraden** — geen aparte versies nodig, schaalt perfect.
+
+——— BESTANDSNAAMCONVENTIE ———
+
+Gebruik consistente naamgeving:
+- gold-nugget.svg (of .png)
+- amethyst-cluster.svg
+- citrine-point.svg
+- aquamarine-column.svg
+- malachite-botryoidal.svg
+
+Suffixes bij PNG:
+- -sm (klein, 40px basis)
+- -md (middel, 80px basis)
+- -lg (groot, 160px basis)
+- @2x, @3x (Retina multipliers)
+
+Voorbeeld:
+- gold-nugget-md.png
+- gold-nugget-md@2x.png
+- gold-nugget-md@3x.png
+
+
+═══════════════════════════════════════════════════════════════════════════════
+6B. MINERAAL-PROMPTS PER PROFIEL (met schaalbaarheidsinstructie)
+═══════════════════════════════════════════════════════════════════════════════
+
+Kopieer deze prompts EXACT naar de AI image generator. Gebruik eerst Recraft of 
+Craiyon. Als het resultaat niet goed is, itereer met kleine aanpassingen.
+
+——————————————————————————————————————————————————————————————————————————————
+GOUD (Au) — AUTISME
+——————————————————————————————————————————————————————————————————————————————
+
+MIDJOURNEY/RECRAFT PROMPT:
+raw gold nugget mineral specimen, irregular asymmetric organic form with 3-4 
+visible facet surfaces, warm golden tones, flat vector illustration style, radial 
+gradient from bright yellow-gold #F0C84A at center to deep amber #9A6F00 at edges, 
+subtle metallic shine as soft edge highlight on top-left, clean minimal aesthetic, 
+white background, scientific mineral illustration, no internal lines, palette 
+#F0C84A #C9A130 #9A6F00, CRITICAL: design must remain instantly recognizable at 
+40px scale, use only 3-4 large smooth surfaces, test at multiple scales before 
+finalizing --style raw --v 6 --ar 1:1 --no texture photorealism clutter small-details
+
+DALL-E / CRAIYON PROMPT:
+Flat vector illustration of a raw gold nugget. Irregular lumpy asymmetric form. 
+3-4 smooth facet surfaces visible. Radial gradient from bright gold (#F0C84A) at 
+center to deep amber-gold (#9A6F00) at edges. Soft highlight along top-left edge. 
+No internal details. Clean minimal scientific style. White background. No texture, 
+no photorealism. IMPORTANT: Design must stay recognizable when scaled to 40px 
+icon size — use large simple shapes only.
+
+VISUELE REFERENTIE:
+Een ruwe goudnugget zoals je die in een museum ziet — organisch, asymmetrisch, 
+met een gevoel van massa en gewicht. Denk aan de goudnuggets uit de Californische 
+goldrush.
+
+SYMBOLIEK:
+De ruwe nugget symboliseert dat autisme uniek en waardevol is in zijn natuurlijke 
+vorm — niet "bewerkt" hoeft te worden om kostbaar te zijn.
+
+——————————————————————————————————————————————————————————————————————————————
+AMETHIST (Am) — ADHD
+——————————————————————————————————————————————————————————————————————————————
+
+MIDJOURNEY/RECRAFT PROMPT:
+amethyst crystal cluster, 4-5 hexagonal prismatic points growing from small dark 
+base, each crystal vertically gradient from near-white #FAFAFA at base to deep 
+purple #4A1E8C at pointed tip, crystals slightly different heights creating depth, 
+flat vector illustration style, geometric facets, soft highlight on 2-3 tips, 
+minimal clean aesthetic, white background, palette #FAFAFA #E0C8FF #7B52AB #4A1E8C, 
+CRITICAL: cluster must read as "purple spiky points" at 40px scale, limit to 4 
+crystals maximum, each crystal simple geometry --style raw --v 6 --ar 1:1 
+--no texture photorealism internal-lines clutter
+
+DALL-E / CRAIYON PROMPT:
+Flat vector illustration of amethyst crystal cluster. 4-5 hexagonal prism crystals 
+with sharp pointed tips, growing from small dark gray base. Each crystal has 
+vertical gradient from milky white (#FAFAFA) at bottom to deep royal purple 
+(#4A1E8C) at tip. Crystals vary in height. Soft highlight on tallest points. 
+3-5 large flat facets per crystal. No internal lines. Clean geometric style. 
+White background. IMPORTANT: Must read as recognizable cluster at 40px — use 
+large simple forms only, maximum 4 crystals.
+
+VISUELE REFERENTIE:
+Een amethyst "cathedral" geode uit Uruguay of Brazilië — meerdere punten naast 
+elkaar, wit aan de basis waar ze aan de rots vastzitten, paars aan de punten.
+
+SYMBOLIEK:
+De cluster van verschillende hoogtes symboliseert de veelvoud aan energie-niveaus 
+en interesses bij ADHD — chaos én structuur tegelijk.
+
+——————————————————————————————————————————————————————————————————————————————
+CITRIEN (Ci) — DYSLEXIE
+——————————————————————————————————————————————————————————————————————————————
+
+MIDJOURNEY/RECRAFT PROMPT:
+citrine quartz crystal point, tall hexagonal prism with sharp pyramidal termination, 
+vertical gradient from near-white transparent #FFFAF5 at base to deep red-orange 
+#A03800 at apex, visible soft light ray through center suggesting translucency, 
+flat vector geometric style, 3-4 flat facet surfaces, warm red-orange palette 
+#FFFAF5 #FFE8C0 #F0A840 #C86018 #A03800, soft highlight on top edge, white 
+background, minimal clean aesthetic, CRITICAL: must read as "red-orange upward 
+point" at 40px, use only 3 large facets, avoid small details --style raw --v 6 
+--ar 1:1 --no brown-tones texture photorealism clutter grey-tones
+
+DALL-E / CRAIYON PROMPT:
+Flat vector illustration of citrine crystal point. Tall slender hexagonal prism 
+with sharp tip. Strong vertical gradient from transparent near-white (#FFFAF5) at 
+base to deep reddish-orange (#A03800) at apex. Translucent light ray visible 
+through crystal center. 3 visible facet surfaces. Soft highlight along top-left 
+edge. No brown or gray tones — only pure red-orange spectrum. Clean geometric 
+style. White background. IMPORTANT: Design must read as recognizable red-orange 
+point at 40px — use 3 large facets only, no small details.
+
+VISUELE REFERENTIE:
+Een lange, puntige citrien-kristalpunt uit Brazilië — bijna transparant aan de 
+basis, opbouwend naar een diep rood-oranje aan de punt. De transparantie is 
+essentieel.
+
+SYMBOLIEK:
+De lichtstraal die door het kristal breekt symboliseert hoe dyslectische mensen 
+informatie via een andere route verwerken — het licht komt er alsnog door, maar 
+op een andere manier.
+
+——————————————————————————————————————————————————————————————————————————————
+AQUAMARIJN (Aq) — DYSCALCULIE
+——————————————————————————————————————————————————————————————————————————————
+
+MIDJOURNEY/RECRAFT PROMPT:
+aquamarine beryl crystal, perfect hexagonal prismatic column with flat top and 
+bottom termination, isometric 3/4 view showing 3 visible facets, blue-green 
+transparent gradient from pale aqua #C8F0F8 on lit facet to deep teal #065868 on 
+shadow facet, subtle translucent inner glow, flat vector geometric style, soft 
+highlight on top-right edge, minimal clean aesthetic, white background, palette 
+#C8F0F8 #68CCE0 #0E8CA0 #065868, CRITICAL: must read as "blue-green column" at 
+40px, use 3 large facets only, no hexagonal interior lines --style raw --v 6 
+--ar 1:1 --no texture photorealism internal-structure clutter
+
+DALL-E / CRAIYON PROMPT:
+Flat vector illustration of aquamarine beryl crystal. Perfect hexagonal prism, 
+upright column with flat top and bottom. Isometric view showing 3 facets. Gradient 
+from pale aqua (#C8F0F8) on bright facet to deep teal (#065868) on shadow facet. 
+Faint inner translucent glow. Soft highlight on upper-right edge. Clean geometric 
+style. White background. No internal hexagon lines. IMPORTANT: Must remain 
+recognizable blue-green column at 40px — 3 large simple facets only.
+
+VISUELE REFERENTIE:
+Een aquamarijn-kristal uit Pakistan of Afghanistan — perfecte hexagonale kolom 
+met vlakke eindvlakken, blauw-groen, en een gevoel van interne symmetrie zonder 
+dat je expliciet structuurlijnen ziet.
+
+SYMBOLIEK:
+De perfecte geometrische structuur symboliseert hoe mensen met dyscalculie vaak 
+via alternatieve strategische routes tot dezelfde nauwkeurige resultaten komen.
+
+——————————————————————————————————————————————————————————————————————————————
+MALACHIET (Ma) — DYSPRAXIE & HSP
+——————————————————————————————————————————————————————————————————————————————
+
+MIDJOURNEY/RECRAFT PROMPT:
+malachite botryoidal specimen, 5-6 overlapping rounded lobes of varying sizes, 
+each lobe showing concentric banding pattern from light green #90D8A8 outer ring 
+to dark green #083018 center repeating 2-3 times per lobe, flat vector geometric 
+style, soft silky highlight on 2-3 major lobes, minimal clean aesthetic, white 
+background, green palette #90D8A8 #3EA868 #1A7A3C #0E5A28 #083018, CRITICAL: must 
+read as "green bubble cluster" at 40px, limit to 4-5 lobes, each with maximum 2 
+concentric rings visible --style raw --v 6 --ar 1:1 --no photorealism texture 
+crystalline-structure sharp-facets
+
+DALL-E / CRAIYON PROMPT:
+Flat vector illustration of malachite mineral. Botryoidal form: 5-6 overlapping 
+rounded bubble-like lobes clustered together. Each lobe shows concentric banding 
+— 2-3 rings per lobe alternating light green (#90D8A8) outer and dark green 
+(#1A7A3C) inner. Soft silky sheen highlight on 2-3 lobes. Clean geometric style. 
+White background. No sharp crystal facets — only smooth rounded forms. IMPORTANT: 
+Must read as recognizable green bubble-cluster at 40px — limit to 4-5 lobes, 
+maximum 2 bands per lobe for clarity.
+
+VISUELE REFERENTIE:
+Een malachiet-specimen uit Congo — geen scherpe kristallen, maar overlappende 
+ronde lobben met de typische concentrische "peacock-eye" bandpatroon. Lijkt op 
+druiventrossen of bubbels die tegen elkaar aangroeien.
+
+SYMBOLIEK:
+De overlappende lobben en gelaagde bandpatronen symboliseren de gelaagde 
+gevoeligheid en veelvoudige sensorische verwerking bij HSP en dyspraxie.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+7. WEBSITE STRUCTUUR & NAVIGATIE
+═══════════════════════════════════════════════════════════════════════════════
+
+——— BESTAANDE STRUCTUUR (behouden) ———
+Hoofdmenu:
+- Home
+- Over ons
+- Wat we doen
+- Autisme begrijpen (deze pagina moet breder worden: "Neurodivergentie begrijpen")
+- Contact
+- Steun ons
+
+——— TE WIJZIGEN ———
+1. Pagina "Autisme begrijpen" hernoemen naar "Neurodivergentie begrijpen"
+2. Op deze pagina: overzicht van alle 5 profielen met hun mineraal-iconen
+3. Voeg een subpagina toe per profiel (optioneel, voor latere uitbreiding)
+
+——— NIEUWE ELEMENTEN ———
+1. Privacy Policy pagina (GDPR-verplicht)
+2. Cookie melding (indien cookies worden gebruikt)
+3. Footer uitbreiden met:
+   - Sociale media links (Facebook, Instagram indien aanwezig)
+   - Nieuwsbrief opt-in (indien gewenst)
+   - Korte missiezin
+   - Link naar privacy policy
+
+
+═══════════════════════════════════════════════════════════════════════════════
+8. HOMEPAGE STRUCTUUR — SECTIE PER SECTIE
+═══════════════════════════════════════════════════════════════════════════════
+
+——— NAVIGATIE ———
+Achtergrond: #1A2A6C (Lapis Diep)
+Logo/merknaam: #F0C84A (Goud Helder)
+Links: rgba(255,255,255,0.6), hover: white met #F0C84A border-bottom
+
+Sticky navigatie — blijft boven aan het scherm bij scrollen
+
+——— HERO SECTIE ———
+Achtergrond: #1A2A6C (Lapis Diep)
+Decoratief element rechtsboven: grote transparante "79 Au Goud" tekst (opacity 0.05)
+
+Structuur:
+- Eyebrow: "Van Goud vzw · Brecht, Antwerpen" (#F0C84A, Lexend 11px uppercase)
+- H1: "Omdat mensen" (wit) "van goud zijn" (#F0C84A, Lexend 700, 40-48px)
+- Subtekst: "Van Goud vzw ondersteunt mensen met autisme en andere vormen van 
+  neurodivergentie. We bouwen bruggen naar begrip, verbinding en waardering." 
+  (rgba(255,255,255,0.6), Atkinson 16px)
+- Twee knoppen:
+  * Primair: "Ontdek wat we doen →" (#F0C84A achtergrond, #1A2A6C tekst)
+  * Secundair: "Ons verhaal" (transparant, witte border en tekst)
+
+——— PROFIELEN SECTIE (nieuw) ———
+Achtergrond: #F8F6F2 (Perkament)
+
+Titel: "Vijf profielen, vijf mineralen" (Lexend 700, #2B4BBF)
+Subtekst: uitleg over het mineralenconcept
+
+Grid van 5 kaarten (horizontaal scrollbaar op mobiel):
+Elke kaart bevat:
+- Mineraal-illustratie bovenaan (72×72px)
+- Symbool badge (bijv. "79 Au Goud")
+- Profiel naam (bijv. "Autisme")
+- Korte beschrijving (2-3 zinnen)
+- Link: "Meer over [profiel] →"
+
+Kleuren per kaart:
+- Goud: achtergrond #FBF3DC, accent #C9A130
+- Amethist: achtergrond #F0EAF9, accent #7B52AB
+- Citrien: achtergrond #FEF0E4, accent #C45C10
+- Aquamarijn: achtergrond #E0F4F6, accent #0E7C8B
+- Malachiet: achtergrond #E2F5EB, accent #1A7A3C
+
+——— "WAAROM VAN GOUD?" SECTIE ———
+Achtergrond: wit
+Maximale breedte: 640px (leesbaarheid)
+
+H2: "Waarom Van Goud?" (#2B4BBF, Lexend 700, 24px)
+Body tekst: Atkinson 18px, #181620, line-height 1.75
+
+Belangrijke punten in goud (#C9A130, bold) highlighten:
+"Autisme is geen defect. Het is een **andere manier van zijn**. Zoals goud blinkt 
+in het licht, is ook wie neurodivergent is waardevol, krachtig en uniek — zelfs 
+als de wereld dat niet altijd meteen ziet."
+
+——— "WAT WE DOEN" SECTIE ———
+Achtergrond: #E8EDFB (Lapis Pale)
+
+4 kolommen (2×2 grid op mobiel):
+- Werkgelegenheid
+- Educatie & Training
+- Begeleiding & Coaching
+- Bewustwording
+
+Elke kolom:
+- Icoon bovenaan (gebruik Font Awesome of lucide-react iconen, kleur #2B4BBF)
+- Titel (Lexend 600, 18px, #2B4BBF)
+- Beschrijving (Atkinson 14px, #3A3750)
+
+——— CALL-TO-ACTION SECTIE ———
+Achtergrond: gradient van #1A2A6C naar #2B4BBF
+Tekst: wit
+
+Centered block:
+H2: "Wil je meer weten of betrokken zijn?" (wit, Lexend 700)
+Subtekst: "Of je nu zelf neurodivergent bent, een familielid ondersteunt, of 
+gewoon meer wilt begrijpen — we staan open voor je."
+Knop: "Neem contact op" (#F0C84A achtergrond, #1A2A6C tekst)
+
+——— FOOTER ———
+Achtergrond: #1A2A6C (Lapis Diep)
+Tekst: rgba(255,255,255,0.6)
+
+3 kolommen:
+1. Over Van Goud
+   - Korte missiezin
+   - BTW: BE1023.342.476
+2. Contact
+   - Andrelaan 4, 2960 Brecht, België
+   - Email (indien beschikbaar)
+   - Sociale media iconen
+3. Navigatie
+   - Links naar alle hoofdpagina's
+   - Link naar Privacy Policy
+
+Copyright onderaan: "© 2025 Van Goud vzw. Alle rechten voorbehouden."
+
+
+═══════════════════════════════════════════════════════════════════════════════
+9. RESPONSIVE DESIGN REGELS
+═══════════════════════════════════════════════════════════════════════════════
+
+——— BREAKPOINTS ———
+- Desktop: 920px+
+- Tablet: 640–920px
+- Mobiel: <640px
+
+——— MOBIELE AANPASSINGEN ———
+1. Navigatie: hamburger menu op <640px
+2. Hero H1: verkleinen naar 28–32px op mobiel
+3. Profielkaarten: horizontaal scrollbare rij (snap scroll) op mobiel
+4. Tekst: min. 16px body op mobiel (nooit kleiner)
+5. Knoppen: min. 44×44px touch target (iOS/Android standaard)
+6. Grid layouts: van 4 kolommen naar 2 kolommen naar 1 kolom
+
+
+═══════════════════════════════════════════════════════════════════════════════
+10. IMPLEMENTATIE TECHNISCH
+═══════════════════════════════════════════════════════════════════════════════
+
+——— HTML/CSS ———
+- Semantische HTML5 tags (<header>, <nav>, <main>, <section>, <footer>)
+- CSS variabelen voor alle kleuren (zie sectie 2)
+- Flexbox en CSS Grid voor layouts
+- Mobile-first benadering
+
+——— TOEGANKELIJKHEID TECHNISCH ———
+- Lang attribuut: <html lang="nl">
+- Alt-teksten voor alle afbeeldingen
+- ARIA labels waar nodig
+- Skip link: <a href="#main" class="skip-link">Spring naar inhoud</a>
+- Focus-visible states voor alle interactieve elementen
+
+——— FONTS LADEN ———
+Via Google Fonts:
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+——— PERFORMANCE ———
+- Lazy loading voor afbeeldingen onder de vouw
+- Mineraal-illustraties: SVG indien mogelijk (schaalbaar), anders PNG met srcset
+- Minimale JavaScript — alleen waar nodig
+
+
+═══════════════════════════════════════════════════════════════════════════════
+11. CONTENT VERBETERINGEN
+═══════════════════════════════════════════════════════════════════════════════
+
+——— HUIDIGE PROBLEMEN OP TE LOSSEN ———
+
+1. SCOPE TE SMAL
+   Huidige tekst: "Van Goud vzw ondersteunt mensen met autisme en hun omgeving."
+   Nieuwe tekst: "Van Goud vzw ondersteunt mensen met autisme en andere vormen 
+   van neurodivergentie (ADHD, dyslexie, dyscalculie, dyspraxie, HSP) en hun 
+   omgeving."
+
+2. GEEN PERSOONLIJK VERHAAL
+   Voeg een "Over ons" sectie toe met foto en korte persoonlijke motivatie van 
+   de oprichters. Bijv:
+   "Wij zijn [naam] en [naam], ouders van [kind met autisme]. Na jaren zoeken 
+   naar de juiste ondersteuning, besloten we Van Goud op te richten — een plek 
+   waar neurodivergente mensen welkom zijn zoals ze zijn."
+
+3. CTA'S TE GENERIEK
+   Huidig: "Neem contact op" / "Ontdek wat we doen"
+   Nieuwe voorstellen:
+   - "Vertel ons jouw verhaal"
+   - "Word vrijwilliger"
+   - "Steun ons met €5/maand"
+   - "Schrijf je in voor een infosessie"
+   - "Bekijk onze openstaande vacatures"
+
+4. GEEN SEO-OPTIMALISATIE
+   Elke pagina moet hebben:
+   - Unieke <title> tag (max. 60 tekens)
+   - Meta description (max. 155 tekens)
+   - H1 tag (slechts één per pagina)
+   
+   Voorbeeld homepage:
+   <title>Van Goud vzw — Ondersteuning voor neurodivergentie in Brecht</title>
+   <meta name="description" content="Van Goud vzw ondersteunt mensen met autisme, 
+   ADHD, dyslexie en andere vormen van neurodivergentie in de regio Brecht. 
+   Werkgelegenheid, begeleiding en educatie.">
+
+5. SOCIALE MEDIA PREVIEW
+   Open Graph tags toevoegen:
+   <meta property="og:title" content="Van Goud vzw — Omdat mensen van goud zijn">
+   <meta property="og:description" content="Ondersteuning voor neurodivergentie 
+   in de regio Brecht">
+   <meta property="og:image" content="https://vangoud.be/images/og-image.jpg">
+   <meta property="og:url" content="https://vangoud.be/">
+
+
+═══════════════════════════════════════════════════════════════════════════════
+12. VEELGESTELDE FOUTEN — VERMIJD DEZE
+═══════════════════════════════════════════════════════════════════════════════
+
+❌ NIET DOEN:
+- Zuiver wit (#FFFFFF) als pagina-achtergrond gebruiken
+- Body tekst kleiner dan 18px
+- Justified text alignment
+- Italic (cursief) voor nadruk in body tekst
+- Witte cirkeltjes als highlights op mineralen
+- Grijstinten in kleurgradiënten van mineralen
+- Omlijningen dikker dan 2.5–3px op illustraties
+- Cluttered designs met teveel interne lijntjes
+- Generic CTA's zoals "Klik hier" of "Lees meer"
+
+✓ WEL DOEN:
+- Perkament (#F8F6F2) als pagina-achtergrond
+- Body tekst minimaal 18px met line-height 1.75
+- Links uitlijnen
+- Bold (700 weight) voor nadruk
+- Subtiele edge highlights op mineralen (geen cirkels)
+- Zuivere kleurgradiënten (licht-naar-verzadigd binnen dezelfde kleur)
+- 3-5 grote vlakken per mineraal, geen details
+- Specifieke, actie-gerichte CTA's
+- Semantische HTML en ARIA waar nodig
+
+
+═══════════════════════════════════════════════════════════════════════════════
+13. CHECKLIST VOOR OPLEVERING
+═══════════════════════════════════════════════════════════════════════════════
+
+Vink af bij oplevering:
+
+DESIGN
+☐ Alle kleuren komen uit het palet (sectie 2)
+☐ Lexend gebruikt voor koppen, Atkinson voor body
+☐ Mineraal-illustraties gegenereerd en geoptimaliseerd
+☐ Alle teksten zijn toegankelijk (18px, line-height 1.75, max. 640px breed)
+
+TECHNISCH
+☐ HTML is semantisch en valideert
+☐ Alle afbeeldingen hebben alt-teksten
+☐ Skip-navigatie aanwezig
+☐ Focus-states zichtbaar op alle interactieve elementen
+☐ Site werkt op mobiel, tablet en desktop
+
+CONTENT
+☐ Scope aangepast (autisme + andere neurodivergentie)
+☐ SEO: unieke titles en meta descriptions per pagina
+☐ Open Graph tags voor sociale media
+☐ Privacy Policy pagina aanwezig
+☐ Contact informatie correct en volledig
+
+TOEGANKELIJKHEID
+☐ WCAG AA contrast ratio gehaald (minimaal 4.5:1)
+☐ Tekst schaalbaar tot 200% zonder layout te breken
+☐ Toetsenbordnavigatie werkt volledig
+☐ Geen cursief gebruikt in body tekst
+☐ Geen justified text
+
+PERFORMANCE
+☐ Google PageSpeed Insights score >80
+☐ Afbeeldingen geoptimaliseerd (WebP, correcte grootte)
+☐ Fonts geladen via Google Fonts met display=swap
+
+
+═══════════════════════════════════════════════════════════════════════════════
+EINDE STIJLGIDS — SUCCES MET DE IMPLEMENTATIE!
+═══════════════════════════════════════════════════════════════════════════════
+
+Dit document bevat alle informatie om vangoud.be te herbouwen volgens de nieuwe 
+huisstijl. Bij vragen of onduidelijkheden, raadpleeg dit document eerst.
+
+Laatst bijgewerkt: 19 februari 2025
+Versie: 2.0 — Finale stijlgids na design review
